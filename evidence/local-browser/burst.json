@@ -1,0 +1,123 @@
+{
+  "sale": {
+    "id": "4e6c8ee7-dabf-4fcc-a1ab-708f16cb059d",
+    "name": "Flash Sale",
+    "runId": "a194f04f-1425-4ffb-a23d-62371b0f0341",
+    "startsAt": 1797062064766,
+    "endsAt": 1797152064766,
+    "createdAt": 1797062064766
+  },
+  "productId": "iphone-16",
+  "openingStock": 5,
+  "bursts": [
+    10,
+    50,
+    100,
+    300
+  ],
+  "duplicates": true,
+  "paused": {
+    "received": 460,
+    "pending": 460,
+    "processing": 0,
+    "retrying": 0,
+    "confirmed": 0,
+    "rejected": 0,
+    "failed": 0,
+    "revenue": 0,
+    "averageMs": null,
+    "sale": {
+      "id": "4e6c8ee7-dabf-4fcc-a1ab-708f16cb059d",
+      "name": "Flash Sale",
+      "runId": "a194f04f-1425-4ffb-a23d-62371b0f0341",
+      "startsAt": 1797062064766,
+      "endsAt": 1797152064766,
+      "createdAt": 1797062064766
+    },
+    "serverTime": 1797062065434,
+    "remaining": 30,
+    "queueDepth": 460,
+    "worker": {
+      "paused": true,
+      "concurrency": 16,
+      "failureRate": 0,
+      "maxAttempts": 5,
+      "active": 0
+    },
+    "samples": [
+      {
+        "time": 1797062065000,
+        "incoming": 460,
+        "completed": 0,
+        "backlog": 460,
+        "active": 0,
+        "confirmed": 0,
+        "failed": 0,
+        "rejected": 0
+      }
+    ],
+    "p95Ms": null
+  },
+  "done": {
+    "received": 460,
+    "pending": 0,
+    "processing": 0,
+    "retrying": 0,
+    "confirmed": 5,
+    "rejected": 455,
+    "failed": 0,
+    "revenue": 89950000,
+    "averageMs": 5012.171739130435,
+    "sale": {
+      "id": "4e6c8ee7-dabf-4fcc-a1ab-708f16cb059d",
+      "name": "Flash Sale",
+      "runId": "a194f04f-1425-4ffb-a23d-62371b0f0341",
+      "startsAt": 1797062064766,
+      "endsAt": 1797152064766,
+      "createdAt": 1797062064766
+    },
+    "serverTime": 1797062075555,
+    "remaining": 25,
+    "queueDepth": 0,
+    "worker": {
+      "paused": false,
+      "concurrency": 16,
+      "failureRate": 0,
+      "maxAttempts": 5,
+      "active": 0
+    },
+    "samples": [
+      {
+        "time": 1797062065000,
+        "incoming": 460,
+        "completed": 208,
+        "backlog": 236,
+        "active": 16,
+        "confirmed": 5,
+        "failed": 0,
+        "rejected": 203
+      },
+      {
+        "time": 1797062070000,
+        "incoming": 0,
+        "completed": 252,
+        "backlog": 0,
+        "active": 0,
+        "confirmed": 0,
+        "failed": 0,
+        "rejected": 252
+      },
+      {
+        "time": 1797062075000,
+        "incoming": 0,
+        "completed": 0,
+        "backlog": 0,
+        "active": 0,
+        "confirmed": 0,
+        "failed": 0,
+        "rejected": 0
+      }
+    ],
+    "p95Ms": 9188
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 2,
+    "time": 1797006869365,
+    "level": "info",
+    "event": "ORDER_ACCEPTED",
+    "saleId": "646541f8-792a-4719-a682-9a51e7adf2d4",
+    "runId": "cf00a17e-8c3f-4095-9f86-f7812c898509",
+    "orderId": "a2591fc6-897e-44d9-9c14-b15aa8e7e282",
+    "messageId": "692ece5c-cbe6-4fea-91e1-d8be23e90a21",
+    "attempt": 0,
+    "durationMs": null
+  },
+  {
+    "id": 3,
+    "time": 1797006869413,
+    "level": "info",
+    "event": "PROCESSING",
+    "saleId": "646541f8-792a-4719-a682-9a51e7adf2d4",
+    "runId": "cf00a17e-8c3f-4095-9f86-f7812c898509",
+    "orderId": "a2591fc6-897e-44d9-9c14-b15aa8e7e282",
+    "messageId": "692ece5c-cbe6-4fea-91e1-d8be23e90a21",
+    "attempt": 1,
+    "durationMs": null
+  },
+  {
+    "id": 4,
+    "time": 1797006869716,
+    "level": "info",
+    "event": "CONFIRMED",
+    "saleId": "646541f8-792a-4719-a682-9a51e7adf2d4",
+    "runId": "cf00a17e-8c3f-4095-9f86-f7812c898509",
+    "orderId": "a2591fc6-897e-44d9-9c14-b15aa8e7e282",
+    "messageId": "692ece5c-cbe6-4fea-91e1-d8be23e90a21",
+    "attempt": 1,
+    "durationMs": 303
+  }
+]

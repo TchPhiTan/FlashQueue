@@ -1,0 +1,24 @@
+{
+  "measuredAt": "2026-12-11T16:34:29.257Z",
+  "node": "v22.18.0",
+  "platform": "darwin",
+  "arch": "arm64",
+  "k6": "k6 v1.0.0 (commit/41b4984b75, go1.24.2, darwin/arm64)",
+  "commit": null,
+  "sourceSha256": "9975e5978c8c49e046ac3c1a83566496ed8bcff5d7740af4bdd381f71087e559",
+  "vus": [
+    1,
+    5,
+    10,
+    20
+  ],
+  "repeats": 3,
+  "modes": [
+    "async",
+    "sync"
+  ],
+  "concurrency": 2,
+  "serviceMs": 300,
+  "initialStock": 5,
+  "pollIntervalMs": 100
+}

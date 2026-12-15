@@ -1,0 +1,16 @@
+{
+  "mode": "sync",
+  "customers": 5,
+  "repeat": 3,
+  "concurrency": 2,
+  "serviceMs": 300,
+  "initialStock": 5,
+  "sale": {
+    "id": "ebc5054d-1013-4770-9c99-dd1b0d235b3b",
+    "name": "K6 sync · 5 VU · 3",
+    "runId": "1ab257c9-35de-431d-91c8-14addc66f58a",
+    "startsAt": 1797006817839,
+    "endsAt": 1797010477839,
+    "createdAt": 1797006877839
+  }
+}

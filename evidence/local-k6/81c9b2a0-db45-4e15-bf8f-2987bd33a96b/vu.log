@@ -1,0 +1,5 @@
+{"vu":3,"requests":6,"postStatus":202,"orderId":"9db4986b-704a-48ec-9c32-ddf918c62f57","status":"CONFIRMED","apiMs":1.699,"observedMs":417,"sessionStatus":201,"polls":4,"http429":0,"http5xx":0,"timeouts":0,"elapsedMs":418}
+{"vu":2,"requests":6,"postStatus":202,"orderId":"ac6253bb-afc0-4e3f-a446-d9402032de6b","status":"CONFIRMED","apiMs":2.952,"observedMs":417,"sessionStatus":201,"polls":4,"http429":0,"http5xx":0,"timeouts":0,"elapsedMs":419}
+{"vu":4,"requests":9,"postStatus":202,"orderId":"72d83e43-51fd-4f77-b884-2758442d9a26","status":"CONFIRMED","apiMs":3.027,"observedMs":728,"sessionStatus":201,"polls":7,"http429":0,"http5xx":0,"timeouts":0,"elapsedMs":732}
+{"vu":5,"requests":9,"postStatus":202,"orderId":"ee96cb80-2b35-45a4-a3c5-e5dfe607f847","status":"CONFIRMED","apiMs":2.819,"observedMs":727,"sessionStatus":201,"polls":7,"http429":0,"http5xx":0,"timeouts":0,"elapsedMs":733}
+{"vu":1,"requests":12,"postStatus":202,"orderId":"6365f0b3-510a-4b2e-917c-308aee7b486a","status":"CONFIRMED","apiMs":2.964,"observedMs":1045,"sessionStatus":201,"polls":10,"http429":0,"http5xx":0,"timeouts":0,"elapsedMs":1052}

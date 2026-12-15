@@ -1,0 +1,35 @@
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......................: 7       16.466559/s
+    checks_succeeded...................: 100.00% 7 out of 7
+    checks_failed......................: 0.00%   0 out of 7
+
+    ✓ guest session created
+    ✓ submitted order accepted
+    ✓ poll succeeded
+    ✓ terminal business result
+
+    HTTP
+    http_req_duration.......................................................: min=1.35ms med=3.3ms avg=3.04ms p(95)=3.93ms max=3.97ms
+      { expected_response:true }............................................: min=1.35ms med=3.3ms avg=3.04ms p(95)=3.93ms max=3.97ms
+    http_req_failed.........................................................: 0.00%  0 out of 6
+    http_reqs...............................................................: 6      14.114193/s
+
+    EXECUTION
+    iteration_duration......................................................: min=425ms  med=425ms avg=425ms  p(95)=425ms  max=425ms 
+    iterations..............................................................: 1      2.352366/s
+
+    NETWORK
+    data_received...........................................................: 4.5 kB 11 kB/s
+    data_sent...............................................................: 2.6 kB 6.0 kB/s
+
+
+

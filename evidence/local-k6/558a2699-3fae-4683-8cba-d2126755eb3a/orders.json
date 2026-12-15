@@ -1,0 +1,21 @@
+[
+  {
+    "id": "22051c94-8ff9-4dae-b1a2-94d0ab3508c7",
+    "userId": "a72c7812-3224-489b-b293-26438e2111a2",
+    "saleId": "2dd525a1-d039-4209-a1c4-a80549a91792",
+    "runId": "558a2699-3fae-4683-8cba-d2126755eb3a",
+    "productId": "airpods-max",
+    "productName": "AirPods Max",
+    "image": "/images/airpods-max.webp",
+    "quantity": 1,
+    "unitPrice": 10990000,
+    "total": 10990000,
+    "status": "CONFIRMED",
+    "attempts": 1,
+    "errorCode": null,
+    "createdAt": 1797006869894,
+    "updatedAt": 1797006870196,
+    "completedAt": 1797006870196,
+    "orderId": "22051c94-8ff9-4dae-b1a2-94d0ab3508c7"
+  }
+]

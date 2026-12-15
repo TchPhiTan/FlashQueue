@@ -1,0 +1,16 @@
+{
+  "mode": "async",
+  "customers": 1,
+  "repeat": 3,
+  "concurrency": 2,
+  "serviceMs": 300,
+  "initialStock": 5,
+  "sale": {
+    "id": "9e5a0fcd-bd1f-4c6e-b8f3-420ce9ac4f17",
+    "name": "K6 async · 1 VU · 3",
+    "runId": "b94dfa48-bcb9-454f-a701-bc6dc48e451b",
+    "startsAt": 1797006811269,
+    "endsAt": 1797010471269,
+    "createdAt": 1797006871269
+  }
+}
